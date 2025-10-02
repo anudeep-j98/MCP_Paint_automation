@@ -121,7 +121,7 @@ async def main():
                 # import pdb; pdb.set_trace()
                 
                 system_prompt = f"""You are an windows automation agent. You have access to various windows tools, which can be used to complete the requested task. 
-                You have the provide the tools name which you have one after another. Just give the 1 function call per request and we will request again for further steps.
+                You are provided with all the tool names which you have to use one after another. Just give the 1 function call per request and we will request again for further steps, Based on past steps provide us next consecutive functions.
 
 Available tools:
 {tools_description}
@@ -318,3 +318,4 @@ if __name__ == "__main__":
     asyncio.run(main())
     
     
+
